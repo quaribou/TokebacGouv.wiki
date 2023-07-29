@@ -13,6 +13,9 @@ Au début de l'année 2022, **_Cérebrum_**, **_Tokebac_** et toute l'équipe de
 À l'été 2023, **_Tokebac_** développe, avec l'aide de **_Cérebrum_**, la premier prototype de la plateforme voit le jour!
 
 **Architecture de vision**
+
 [Miro de l'architecture de vision de Tokebac](https://miro.com/app/board/uXjVOt0sOpQ=/)
+
 **Produit minimum viable**
+
 https://tokebac-dev.vercel.app/welcome
